@@ -10,12 +10,11 @@
 <body><main>
 <header class="top"><span class="tag">IWC401 · day 02</span><span class="tag">Interactive reflection</span></header>
 <h1>Keep me<br><em>in the loop.</em></h1>
-<p class="intro">I want an AI that notices what might help. I don’t want it to decide what matters for me. Try three situations and choose where you’d draw the line.</p>
-<section class="panel" aria-label="Three situations">
+<p class="intro">I want an AI that notices what might help. I don’t want it to decide what matters for me. Try two situations and choose where you’d draw the line.</p>
+<section class="panel" aria-label="Two situations">
 <nav class="steps" aria-label="Situation">
 <button type="button" data-tab="fear" aria-pressed="true">01 · Fear</button>
-<button type="button" data-tab="concern" aria-pressed="false">02 · Concern</button>
-<button type="button" data-tab="hope" aria-pressed="false">03 · Hope</button>
+<button type="button" data-tab="hope" aria-pressed="false">02 · Hope</button>
 </nav>
 <div class="layout"><div><p class="tag eyebrow" id="label"></p><h2 id="scenario"></h2><p class="quote" id="question"></p><div id="choices"></div><p class="takeaway" id="takeaway"></p></div>
 <div class="result" aria-live="polite" aria-atomic="true"><div class="tag">What happens next</div><h3 id="resultTitle"></h3><p id="resultText"></p></div></div>
@@ -27,10 +26,7 @@ const stories = {
 fear:{label:"01 / Fear",title:"Who presses Send?",question:"My AI drafts a message in my voice. It's confident enough to send it without me.",takeaway:"My line: drafting is help. Speaking for me is a decision.",choices:[
 ["Let it send","Fast, but no chance to catch the tone","The message is gone before I see it. Even if the words are right, I didn't decide to say them."],
 ["Show me first","Still useful. Still my call.","The AI gives me a draft. I can edit it, approve it, or decide not to send anything."]]},
-concern:{label:"02 / Concern",title:"Who counts as a user?",question:"I have hundreds of AI-simulated reactions to an interface. Can I say I know what people want?",takeaway:"My line: synthetic responses can generate hypotheses, not stand in for real users.",choices:[
-["Treat the simulation as evidence","More rows, not necessarily more knowledge","The result looks precise, but I could just be measuring what the model expects people to say."],
-["Test with real people","An exercise becomes a research question","I keep the simulated and real responses separate, then look for where they disagree."]]},
-hope:{label:"03 / Hope",title:"Can it notice without nagging?",question:"My assistant notices a deadline and has one useful suggestion. Should it interrupt me?",takeaway:"My ideal: proactive when it helps, quiet when it doesn’t, and easy to override.",choices:[
+hope:{label:"02 / Hope",title:"Can it notice without nagging?",question:"My assistant notices a deadline and has one useful suggestion. Should it interrupt me?",takeaway:"My ideal: proactive when it helps, quiet when it doesn’t, and easy to override.",choices:[
 ["Interrupt whenever it finds something","Every suggestion competes for attention","Even useful suggestions stop feeling useful if I have to sort through constant interruptions."],
 ["Nudge me when it can change what I do","Good timing beats more notifications","It tells me why now matters, offers one action, and lets me dismiss it."]]}
 };
